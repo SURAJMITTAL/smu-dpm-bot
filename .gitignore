@@ -24,10 +24,6 @@ wheels/
 .installed.cfg
 *.egg
 
-# Vector Store (Local Search Index)
-vectorstore/
-db_faiss/
-
 # Streamlit
 .streamlit/config.toml
 
